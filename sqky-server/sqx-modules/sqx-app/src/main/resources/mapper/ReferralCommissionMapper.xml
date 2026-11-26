@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.sqx.app.referral.commission.db.mapper.ReferralCommissionMapper">
+
+    <!-- 累计收益：订单佣金 + 医生问诊收益（不含提现流水） -->
+    <select id="sumUserCommission" resultType="java.math.BigDecimal">
+        SELECT IFNULL(SUM(amount), 0)
+        FROM referral_commission
+        WHERE user_id = #{userId}
+          AND type IN (1, 2)
+    </select>
+
+    <select id="sumAmount" resultType="java.math.BigDecimal">
+        SELECT IFNULL(SUM(amount), 0)
+        FROM referral_commission
+        WHERE user_id = #{userId}
+          AND type IN (1, 2)
+          <if test="startTime != null">
+              AND create_time &gt;= #{startTime}
+          </if>
+          <if test="endTime != null">
+              AND create_time &lt; #{endTime}
+          </if>
+    </select>
+
+    <!-- 收益明细列表（邀请人视角：来自下级订单的佣金） -->
+    <select id="referralList" resultType="com.sqx.app.referral.commission.domain.vo.ReferralListVo">
+        SELECT
+            IFNULL(NULLIF(u.real_name, ''), IFNULL(u.user_name, '用户')) AS userName,
+            u.avatar AS avatar,
+            rc.amount AS amount
+        FROM referral_commission rc
+        LEFT JOIN mall_order o ON o.id = rc.order_id
+        LEFT JOIN `tb_user` u ON u.user_id = o.user_id
+        WHERE rc.user_id = #{userId}
+          AND rc.type IN (1, 2)
+        ORDER BY rc.id DESC
+    </select>
+
+</mapper>

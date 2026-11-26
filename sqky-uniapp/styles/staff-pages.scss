@@ -1,0 +1,780 @@
+/* 员工中心业务页共用样式 */
+@import '@/styles/shell-tokens.scss';
+
+.page {
+  min-height: 100vh;
+  background: $sqx-bg-page;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-action {
+  color: $sqx-brand;
+  font-size: 28rpx;
+  padding-right: 8rpx;
+  font-weight: 600;
+}
+
+/* 导航栏主操作：胶囊按钮（避开微信右上角系统胶囊） */
+.nav-action-btn {
+  margin-right: 8rpx;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: $sqx-btn-h-md;
+  min-width: $sqx-btn-min-md;
+  padding: 0 $sqx-btn-px-md;
+  border-radius: $sqx-radius-round;
+  background: $sqx-brand;
+  color: #fff;
+  font-size: $sqx-btn-fs-md;
+  font-weight: 600;
+  line-height: 1;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.scroll {
+  padding: 24rpx;
+  box-sizing: border-box;
+}
+
+.safe-bottom {
+  height: calc(24rpx + env(safe-area-inset-bottom));
+}
+
+.tabs {
+  display: flex;
+  gap: 12rpx;
+  padding: 16rpx 24rpx;
+  background: #fff;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 10rpx 22rpx;
+  border-radius: 999rpx;
+  background: $sqx-bg-page;
+  color: $sqx-text-secondary;
+  font-size: 24rpx;
+}
+
+.tab--on {
+  background: $sqx-brand-light;
+  color: $sqx-brand-dark;
+  font-weight: 600;
+}
+
+.card {
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 24rpx;
+  margin-bottom: 16rpx;
+  display: flex;
+  /* 右侧操作相对整卡垂直居中，避免「顶着标题」偏高 */
+  align-items: center;
+  gap: 16rpx;
+  box-shadow: $sqx-shadow-card;
+}
+
+.card--active {
+  opacity: 0.92;
+}
+
+/* 管理列表：内容与操作分层；底边距交给 footer，避免按钮视觉偏高 */
+.card--manage {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  padding-bottom: 0;
+}
+
+/* 管理列表：封面/缩略图 + 文案横排，底部操作仍通栏 */
+.card__body-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 20rpx;
+}
+
+.card__thumb {
+  position: relative;
+  width: 168rpx;
+  height: 126rpx;
+  border-radius: 14rpx;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: $sqx-bg-page;
+}
+
+.card__thumb--square {
+  width: 132rpx;
+  height: 132rpx;
+}
+
+.card__thumb-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* 报修等多图：卡片内缩略图条 */
+.card__photos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-top: 14rpx;
+}
+
+.card__photo {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 12rpx;
+  overflow: hidden;
+  background: $sqx-bg-page;
+  flex-shrink: 0;
+}
+
+.card__photo-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.card__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16rpx;
+  margin-bottom: 8rpx;
+}
+
+/* 封面左上角运营角标：依附媒体，不参与标题行排版 */
+.card__hot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  padding: 6rpx 14rpx 8rpx;
+  border-radius: 0 0 12rpx 0;
+  font-size: 20rpx;
+  font-weight: 700;
+  letter-spacing: 1rpx;
+  line-height: 1.2;
+  color: #fff;
+  background: linear-gradient(135deg, #ff8a3d 0%, $sqx-orange 100%);
+  box-shadow: 0 4rpx 12rpx rgba(255, 107, 0, 0.28);
+}
+
+.card--manage .card__title {
+  flex: 1;
+  min-width: 0;
+  font-size: 30rpx;
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+
+.card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-top: 20rpx;
+  margin-left: -24rpx;
+  margin-right: -24rpx;
+  padding: 16rpx 24rpx;
+  border-top: 1rpx solid $sqx-border;
+  background: #fafbfc;
+  border-radius: 0 0 20rpx 20rpx;
+}
+
+.card__avatar {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: $sqx-bg-page;
+}
+
+.card__avatar-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.card__main {
+  flex: 1;
+  min-width: 0;
+}
+
+.card__title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: $sqx-text-primary;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+
+.card__title-row {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  margin-bottom: 8rpx;
+}
+
+.card__status {
+  flex-shrink: 0;
+  font-size: 26rpx;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.card__status--on {
+  color: $sqx-brand-dark;
+}
+
+.card__status--warn {
+  color: #d48806;
+}
+
+.card__status--ended {
+  color: $sqx-text-secondary;
+}
+
+.card__meta {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: $sqx-text-secondary;
+  display: block;
+  line-height: 1.4;
+}
+
+.card__desc {
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  color: $sqx-text-body;
+  display: block;
+  line-height: 1.5;
+}
+
+.card__ops {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 12rpx;
+  flex-shrink: 0;
+  align-self: center;
+}
+
+.link {
+  color: $sqx-brand;
+  font-size: 26rpx;
+}
+
+.warn {
+  color: #e6a23c;
+}
+
+.danger {
+  color: $sqx-danger;
+}
+
+.ops {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-top: 16rpx;
+}
+
+/* 卡片操作按钮 · 统一 md 规格（高度/字号/最小宽度一致，避免长短文案导致大小乱） */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: $sqx-btn-h-md;
+  min-width: $sqx-btn-min-md;
+  padding: 0 $sqx-btn-px-md;
+  border-radius: $sqx-radius-round;
+  background: $sqx-brand;
+  color: #fff;
+  font-size: $sqx-btn-fs-md;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.btn.ghost {
+  background: $sqx-brand-light;
+  color: $sqx-brand-dark;
+  border: 1rpx solid rgba(29, 185, 84, 0.22);
+}
+
+.btn.warn {
+  background: $sqx-orange-light;
+  color: $sqx-orange;
+  border: 1rpx solid rgba(255, 107, 0, 0.22);
+}
+
+.btn.danger {
+  background: rgba(255, 68, 68, 0.1);
+  color: $sqx-danger;
+  border: 1rpx solid rgba(255, 68, 68, 0.18);
+}
+
+.empty {
+  text-align: center;
+  color: $sqx-text-secondary;
+  padding: 64rpx 24rpx;
+  font-size: 26rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24rpx;
+}
+
+.empty__btn {
+  margin-top: 8rpx;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: $sqx-btn-h-md;
+  min-width: 200rpx;
+  padding: 0 40rpx;
+  border-radius: $sqx-radius-round;
+  background: $sqx-brand;
+  color: #fff;
+  font-size: $sqx-btn-fs-md;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.empty__btn:active {
+  opacity: 0.85;
+}
+
+.toolbar {
+  display: flex;
+  gap: 12rpx;
+  margin-bottom: 16rpx;
+  align-items: center;
+}
+
+.toolbar__input {
+  flex: 1;
+  background: #fff;
+  border-radius: 12rpx;
+  padding: 18rpx 20rpx;
+  font-size: 26rpx;
+}
+
+.mini-btn {
+  background: $sqx-brand;
+  color: #fff;
+  border-radius: 12rpx;
+  padding: 18rpx 24rpx;
+  font-size: 26rpx;
+  white-space: nowrap;
+}
+
+.batch-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16rpx;
+  padding: 16rpx 20rpx;
+  background: $sqx-brand-light;
+  border-radius: 16rpx;
+}
+
+.batch-bar__text {
+  font-size: 24rpx;
+  color: $sqx-brand-dark;
+}
+
+.batch-bar__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: $sqx-btn-h-md;
+  min-width: $sqx-btn-min-md;
+  padding: 0 $sqx-btn-px-md;
+  font-size: $sqx-btn-fs-md;
+  color: #fff;
+  background: $sqx-brand;
+  border-radius: $sqx-radius-round;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.sheet {
+  padding: 28rpx 28rpx 0;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+  min-height: 0;
+  width: 100%;
+}
+
+.sheet__title {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: $sqx-text-primary;
+  margin-bottom: 20rpx;
+  padding-right: 56rpx;
+  display: block;
+  flex-shrink: 0;
+}
+
+/*
+ * 表单区可滚动，底部操作条始终钉在 sheet 内。
+ * 此前 overflow:visible + 长表单会把「发布/保存」挤出 85vh 被裁切。
+ */
+.sheet__body {
+  flex: 1;
+  min-height: 0;
+  box-sizing: border-box;
+}
+
+.sheet__body--form {
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 8rpx;
+}
+
+.sheet__body--list {
+  max-height: 62vh;
+  height: 62vh;
+}
+
+.sheet__footer {
+  flex-shrink: 0;
+  padding: 16rpx 0 calc(20rpx + env(safe-area-inset-bottom));
+  background: #fff;
+  box-shadow: 0 -4rpx 16rpx rgba(0, 0, 0, 0.04);
+}
+
+.field {
+  margin-bottom: 20rpx;
+}
+
+.field__label {
+  display: block;
+  font-size: 24rpx;
+  color: $sqx-text-secondary;
+  margin-bottom: 10rpx;
+}
+
+.field__hint {
+  margin-left: 8rpx;
+  font-size: 22rpx;
+  color: $sqx-text-placeholder;
+  font-weight: 400;
+}
+
+.field__hint-line {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 22rpx;
+  color: $sqx-text-placeholder;
+  line-height: 1.4;
+}
+
+.req {
+  color: $sqx-danger;
+}
+
+.cover-upload {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+}
+
+.cover-upload__item {
+  position: relative;
+  width: 200rpx;
+  height: 200rpx;
+  border-radius: $sqx-radius-md;
+  overflow: hidden;
+  background: $sqx-bg-page;
+}
+
+.cover-upload__img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.cover-upload__del {
+  position: absolute;
+  top: 6rpx;
+  right: 6rpx;
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cover-upload__add {
+  width: 200rpx;
+  height: 200rpx;
+  border-radius: $sqx-radius-md;
+  border: 2rpx dashed $sqx-divider;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8rpx;
+  background: $sqx-bg-page;
+  box-sizing: border-box;
+}
+
+.cover-upload__add:active {
+  border-color: $sqx-brand;
+  background: $sqx-brand-light;
+}
+
+.cover-upload__add-text {
+  font-size: 24rpx;
+  color: $sqx-text-placeholder;
+}
+
+.field__input,
+.field__textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background: $sqx-bg-page;
+  border-radius: 14rpx;
+  padding: 22rpx 20rpx;
+  font-size: 28rpx;
+  color: $sqx-text-primary;
+}
+
+.field__input {
+  /* 显式高度，避免小程序 input 可点区域塌缩 */
+  min-height: 88rpx;
+  height: 88rpx;
+  line-height: 44rpx;
+}
+
+.field__textarea {
+  min-height: 160rpx;
+  line-height: 1.5;
+  width: 100%;
+}
+
+.field__picker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: $sqx-bg-page;
+  border-radius: 14rpx;
+  padding: 22rpx 20rpx;
+}
+
+.field__picker .on {
+  font-size: 28rpx;
+  color: $sqx-text-primary;
+}
+
+.field__picker .ph {
+  font-size: 28rpx;
+  color: $sqx-text-placeholder;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: $sqx-btn-h-sm;
+  padding: 0 $sqx-btn-px-sm;
+  border-radius: $sqx-radius-round;
+  background: $sqx-bg-page;
+  color: $sqx-text-secondary;
+  font-size: $sqx-btn-fs-sm;
+  font-weight: 500;
+  line-height: 1;
+  border: 2rpx solid transparent;
+  white-space: nowrap;
+}
+
+.chip--on {
+  background: $sqx-brand-light;
+  color: $sqx-brand-dark;
+  border-color: $sqx-brand;
+  font-weight: 600;
+}
+
+.btn-primary {
+  width: 100%;
+  height: 88rpx;
+  border-radius: 44rpx;
+  background: $sqx-brand;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30rpx;
+  font-weight: 600;
+  box-sizing: border-box;
+}
+
+.btn-primary.disabled {
+  opacity: 0.55;
+}
+
+.reg-row {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid $sqx-border;
+}
+
+.reg-row__avatar {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: $sqx-bg-page;
+}
+
+.reg-row__avatar-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.reg-row__main {
+  flex: 1;
+  min-width: 0;
+}
+
+.reg-row__name {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: $sqx-text-primary;
+  display: block;
+}
+
+.reg-row__meta {
+  margin-top: 6rpx;
+  font-size: 22rpx;
+  color: $sqx-text-secondary;
+  display: block;
+}
+
+.reg-row__status {
+  font-size: 22rpx;
+  color: $sqx-text-secondary;
+  flex-shrink: 0;
+}
+
+.dish-pick {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  padding: 18rpx 0;
+  border-bottom: 1rpx solid $sqx-border;
+}
+
+.dish-pick--on {
+  background: transparent;
+}
+
+.dish-pick--disabled {
+  opacity: 0.55;
+}
+
+.dish-pick__check {
+  width: 36rpx;
+  height: 36rpx;
+  border-radius: 8rpx;
+  border: 2rpx solid #c8c9cc;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #fff;
+}
+
+.dish-pick__check--on {
+  background: $sqx-brand;
+  border-color: $sqx-brand;
+}
+
+.dish-pick__check--disabled {
+  background: #c8c9cc;
+  border-color: #c8c9cc;
+}
+
+.dish-pick__thumb {
+  width: 88rpx;
+  height: 88rpx;
+  border-radius: 12rpx;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: $sqx-bg-page;
+}
+
+.dish-pick__thumb-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.dish-pick__main {
+  flex: 1;
+  min-width: 0;
+}
+
+.dish-pick__name {
+  font-size: 28rpx;
+  color: $sqx-text-primary;
+  font-weight: 600;
+  display: block;
+}
+
+.dish-pick__meta {
+  margin-top: 6rpx;
+  font-size: 22rpx;
+  color: $sqx-text-secondary;
+  display: block;
+}
+
+.dish-pick__tag {
+  margin-left: 10rpx;
+  color: $sqx-brand-dark;
+  font-weight: 600;
+}

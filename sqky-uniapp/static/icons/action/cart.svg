@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- shopping bag · larger optical size, less canvas padding -->
+  <path
+    d="M7 14H41L37.8 42.4C37.5 44.4 35.8 46 33.8 46H14.2C12.2 46 10.5 44.4 10.2 42.4L7 14Z"
+    stroke="#222222"
+    stroke-width="3.4"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M16 14V11C16 7.1 19.1 4 23 4H25C28.9 4 32 7.1 32 11V14"
+    stroke="#222222"
+    stroke-width="3.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M7 14H41"
+    stroke="#222222"
+    stroke-width="3.4"
+    stroke-linecap="round"
+  />
+</svg>

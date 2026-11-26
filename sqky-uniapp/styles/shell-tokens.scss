@@ -1,0 +1,99 @@
+/**
+ * 社区康养 uniapp 共享壳 Design Token（layoutSpec brandHex #1DB954）
+ * 页面/组件请优先使用 var(--sqx-*) 或下方 SCSS 变量，禁止各页硬编码色值
+ */
+
+/* ---- 品牌色 ---- */
+$sqx-brand: #1DB954;
+$sqx-brand-dark: #17a648;
+$sqx-brand-light: #E8F9EF;
+$sqx-brand-gradient: linear-gradient(135deg, #1DB954 0%, #17a648 100%);
+
+/* ---- 辅助色 ---- */
+$sqx-orange: #FF6B00;
+$sqx-orange-light: #FFF3E8;
+$sqx-purple: #7C3AED;
+$sqx-purple-light: #F3EFFE;
+$sqx-topbar-tint: #E2D6FE;
+$sqx-danger: #FF4444;
+$sqx-blue: #2979FF;
+
+/* ---- 中性色 ---- */
+$sqx-bg-page: #F5F7F9;
+$sqx-bg-card: #FFFFFF;
+$sqx-bg-search: #F5F7F9;
+/** 内容型顶栏浅底（首页/社区）：轻品牌，不与下方 hero/社区卡抢戏 */
+$sqx-bg-nav-soft: #effaf3;
+$sqx-text-primary: #222222;
+$sqx-text-body: #333333;
+$sqx-text-secondary: #999999;
+$sqx-text-placeholder: #bbbbbb;
+$sqx-border: #F0F0F0;
+$sqx-divider: #e0e0e0;
+
+/* ---- 圆角 ---- */
+$sqx-radius-sm: 8rpx;
+$sqx-radius-md: 16rpx;
+$sqx-radius-lg: 20rpx;
+$sqx-radius-xl: 24rpx;
+$sqx-radius-pill: 48rpx;
+$sqx-radius-round: 9999rpx;
+
+/* ---- 阴影 ---- */
+$sqx-shadow-card: 0 2rpx 16rpx rgba(0, 0, 0, 0.06);
+$sqx-shadow-float: 0 8rpx 32rpx rgba(29, 185, 84, 0.4);
+$sqx-shadow-footer: 0 -2rpx 16rpx rgba(0, 0, 0, 0.08);
+
+/* ---- 间距 ---- */
+$sqx-gap-page: 24rpx;
+$sqx-gap-section: 20rpx;
+$sqx-padding-card: 24rpx;
+
+/* ---- TabBar（与 pages.json / layoutSpec 一致）---- */
+$sqx-tab-color: #999999;
+$sqx-tab-active: #1DB954;
+$sqx-tab-bg: #FFFFFF;
+
+/* ---- 按钮规格（全项目只允许这三档，禁止各页自造高度）---- */
+/** 状态标签 / 小 chip */
+$sqx-btn-h-sm: 48rpx;
+$sqx-btn-fs-sm: 24rpx;
+$sqx-btn-px-sm: 16rpx;
+/** 卡片/列表次要操作（签到、删除、查看详情、取消报名等） */
+$sqx-btn-h-md: 56rpx;
+$sqx-btn-fs-md: 26rpx;
+$sqx-btn-px-md: 24rpx;
+$sqx-btn-min-md: 128rpx;
+/** 页底主 CTA */
+$sqx-btn-h-lg: 88rpx;
+$sqx-btn-fs-lg: 32rpx;
+
+/* CSS 变量注入（App.vue 也会写入 page，便于运行时读取） */
+:root,
+page {
+  --sqx-brand: #{$sqx-brand};
+  --sqx-brand-dark: #{$sqx-brand-dark};
+  --sqx-brand-light: #{$sqx-brand-light};
+  --sqx-orange: #{$sqx-orange};
+  --sqx-topbar-tint: #{$sqx-topbar-tint};
+  --sqx-bg-page: #{$sqx-bg-page};
+  --sqx-bg-card: #{$sqx-bg-card};
+  --sqx-bg-nav-soft: #{$sqx-bg-nav-soft};
+  --sqx-text-primary: #{$sqx-text-primary};
+  --sqx-text-secondary: #{$sqx-text-secondary};
+  --sqx-radius-lg: #{$sqx-radius-lg};
+  --sqx-radius-xl: #{$sqx-radius-xl};
+  --sqx-shadow-card: #{$sqx-shadow-card};
+
+  /* 对齐 uview-plus 主色至品牌绿 */
+  --up-primary: #{$sqx-brand};
+  --up-primary-dark: #{$sqx-brand-dark};
+  --up-primary-disabled: #9ad4b0;
+  --up-primary-light: #{$sqx-brand-light};
+  --up-success: #{$sqx-brand};
+  --up-success-dark: #{$sqx-brand-dark};
+  --up-success-light: #{$sqx-brand-light};
+  --up-page-bg-color: #{$sqx-bg-page};
+  --up-bg-color: #{$sqx-bg-page};
+  --up-card-bg-color: #{$sqx-bg-card};
+}

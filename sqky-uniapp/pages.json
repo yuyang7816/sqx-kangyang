@@ -1,0 +1,727 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^u--(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+      "^up-(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+      "^u-([^-].*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+      "^sqx-(.*)": "@/components/sqx-$1/sqx-$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "社区康养",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/community/index",
+      "style": {
+        "navigationBarTitleText": "社区",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/mall/index",
+      "style": {
+        "navigationBarTitleText": "康养商城",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/service/index",
+      "style": {
+        "navigationBarTitleText": "服务",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/my/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/my/profile",
+      "style": {
+        "navigationBarTitleText": "个人资料",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/auth/login",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationBarBackgroundColor": "#1DB954",
+        "navigationBarTextStyle": "white",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/auth/realname",
+      "style": {
+        "navigationBarTitleText": "实名认证",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/message/index",
+      "style": {
+        "navigationBarTitleText": "消息中心",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/health/record",
+      "style": {
+        "navigationBarTitleText": "健康档案",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/health/data",
+      "style": {
+        "navigationBarTitleText": "健康趋势",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/health/detail",
+      "style": {
+        "navigationBarTitleText": "血压明细",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/health/relative",
+      "style": {
+        "navigationBarTitleText": "健康状态",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/device/index",
+      "style": {
+        "navigationBarTitleText": "智能设备",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/device/ble",
+      "style": {
+        "navigationBarTitleText": "蓝牙搜索设备",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/consultation/index",
+      "style": {
+        "navigationBarTitleText": "在线问诊",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/consultation/chat",
+      "style": {
+        "navigationBarTitleText": "AI健康助手",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/consultation/doctor",
+      "style": {
+        "navigationBarTitleText": "预约医生",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/consultation/mylist",
+      "style": {
+        "navigationBarTitleText": "我的预约",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/consultation/result",
+      "style": {
+        "navigationBarTitleText": "问诊结果",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/workbench/index",
+      "style": {
+        "navigationBarTitleText": "我的工作台",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/workbench/consult-chat",
+      "style": {
+        "navigationBarTitleText": "医患沟通",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/staff/index",
+      "style": {
+        "navigationBarTitleText": "员工中心",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/staff/activity",
+      "style": {
+        "navigationBarTitleText": "活动管理",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/staff/repair",
+      "style": {
+        "navigationBarTitleText": "报修工单",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/staff/volunteer",
+      "style": {
+        "navigationBarTitleText": "志愿管理",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/staff/news",
+      "style": {
+        "navigationBarTitleText": "健康资讯",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/staff/job",
+      "style": {
+        "navigationBarTitleText": "就业招聘",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/staff/canteen",
+      "style": {
+        "navigationBarTitleText": "食堂排菜",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/search/index",
+      "style": {
+        "navigationBarTitleText": "搜索",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/news/index",
+      "style": {
+        "navigationBarTitleText": "健康资讯",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/notice/index",
+      "style": {
+        "navigationBarTitleText": "社区公告",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/news/detail",
+      "style": {
+        "navigationBarTitleText": "资讯详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/activity/index",
+      "style": {
+        "navigationBarTitleText": "社区活动",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/activity/detail",
+      "style": {
+        "navigationBarTitleText": "活动详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/activity/mylist",
+      "style": {
+        "navigationBarTitleText": "我的报名",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/neighbor/index",
+      "style": {
+        "navigationBarTitleText": "邻里信息",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/neighbor/detail",
+      "style": {
+        "navigationBarTitleText": "信息详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/neighbor/publish",
+      "style": {
+        "navigationBarTitleText": "发布信息",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/neighbor/chat",
+      "style": {
+        "navigationBarTitleText": "邻里咨询",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/neighbor/sessions",
+      "style": {
+        "navigationBarTitleText": "邻里咨询",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/repair/index",
+      "style": {
+        "navigationBarTitleText": "社区报修",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/repair/list",
+      "style": {
+        "navigationBarTitleText": "报修记录",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/volunteer/index",
+      "style": {
+        "navigationBarTitleText": "志愿服务",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/volunteer/detail",
+      "style": {
+        "navigationBarTitleText": "活动详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/volunteer/mylist",
+      "style": {
+        "navigationBarTitleText": "我的志愿",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/job/index",
+      "style": {
+        "navigationBarTitleText": "灵活就业",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/job/detail",
+      "style": {
+        "navigationBarTitleText": "岗位详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/job/mylist",
+      "style": {
+        "navigationBarTitleText": "我的投递",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/canteen/index",
+      "style": {
+        "navigationBarTitleText": "食堂订餐",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/canteen/dish",
+      "style": {
+        "navigationBarTitleText": "菜品详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/service/booking",
+      "style": {
+        "navigationBarTitleText": "上门服务",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/service/review",
+      "style": {
+        "navigationBarTitleText": "服务评价",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/mall/product",
+      "style": {
+        "navigationBarTitleText": "商品详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/mall/cart",
+      "style": {
+        "navigationBarTitleText": "购物车",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/mall/search",
+      "style": {
+        "navigationBarTitleText": "搜索",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/order/index",
+      "style": {
+        "navigationBarTitleText": "我的订单",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/order/detail",
+      "style": {
+        "navigationBarTitleText": "订单详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/order/logistics",
+      "style": {
+        "navigationBarTitleText": "物流详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/order/voucher",
+      "style": {
+        "navigationBarTitleText": "使用凭证",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/aftersale/index",
+      "style": {
+        "navigationBarTitleText": "售后申请",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/aftersale/progress",
+      "style": {
+        "navigationBarTitleText": "售后进度",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/groupbuy/index",
+      "style": {
+        "navigationBarTitleText": "拼团活动",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/groupbuy/detail",
+      "style": {
+        "navigationBarTitleText": "拼团详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/confirm-order/index",
+      "style": {
+        "navigationBarTitleText": "确认订单",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/member/index",
+      "style": {
+        "navigationBarTitleText": "会员中心",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/points/index",
+      "style": {
+        "navigationBarTitleText": "积分商城",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/points/exchange",
+      "style": {
+        "navigationBarTitleText": "积分兑换详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/points/records",
+      "style": {
+        "navigationBarTitleText": "兑换记录",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/points/ledger",
+      "style": {
+        "navigationBarTitleText": "积分明细",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/wallet/index",
+      "style": {
+        "navigationBarTitleText": "钱包余额",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/wallet/recharge",
+      "style": {
+        "navigationBarTitleText": "充值",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/wallet/withdraw",
+      "style": {
+        "navigationBarTitleText": "提现",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/distribution/index",
+      "style": {
+        "navigationBarTitleText": "分销中心",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/distribution/orders",
+      "style": {
+        "navigationBarTitleText": "推广订单",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/distribution/withdraw",
+      "style": {
+        "navigationBarTitleText": "提现",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/distribution/qrcode",
+      "style": {
+        "navigationBarTitleText": "邀请好友",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/distribution/team",
+      "style": {
+        "navigationBarTitleText": "我的团队",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/distribution/earnings",
+      "style": {
+        "navigationBarTitleText": "我的收益",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/favorites/index",
+      "style": {
+        "navigationBarTitleText": "我的收藏",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/help/index",
+      "style": {
+        "navigationBarTitleText": "帮助中心",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/help/detail",
+      "style": {
+        "navigationBarTitleText": "帮助详情",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/index",
+      "style": {
+        "navigationBarTitleText": "设置",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/privacy",
+      "style": {
+        "navigationBarTitleText": "隐私设置",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/about",
+      "style": {
+        "navigationBarTitleText": "关于我们",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/agreement",
+      "style": {
+        "navigationBarTitleText": "协议",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/address/index",
+      "style": {
+        "navigationBarTitleText": "收货地址",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/address/edit",
+      "style": {
+        "navigationBarTitleText": "编辑地址",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/webView/webView",
+      "style": {
+        "navigationBarTitleText": "详情",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    // #ifdef H5
+    "navigationStyle": "custom",
+    // #endif
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "社区康养",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#F5F7F9"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#1DB954",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home_on.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/community/index",
+        "iconPath": "static/tabbar/community.png",
+        "selectedIconPath": "static/tabbar/community_on.png",
+        "text": "社区"
+      },
+      {
+        "pagePath": "pages/mall/index",
+        "iconPath": "static/tabbar/mall.png",
+        "selectedIconPath": "static/tabbar/mall_on.png",
+        "text": "商城"
+      },
+      {
+        "pagePath": "pages/service/index",
+        "iconPath": "static/tabbar/service.png",
+        "selectedIconPath": "static/tabbar/service_on.png",
+        "text": "服务"
+      },
+      {
+        "pagePath": "pages/my/index",
+        "iconPath": "static/tabbar/my.png",
+        "selectedIconPath": "static/tabbar/my_on.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "uniIdRouter": {}
+}

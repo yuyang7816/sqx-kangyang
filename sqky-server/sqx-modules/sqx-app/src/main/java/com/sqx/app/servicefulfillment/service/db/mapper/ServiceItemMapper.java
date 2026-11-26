@@ -1,0 +1,7 @@
+package com.sqx.app.servicefulfillment.service.db.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.sqx.app.servicefulfillment.service.domain.entity.ServiceItem;
+
+public interface ServiceItemMapper extends BaseMapper<ServiceItem> {
+}

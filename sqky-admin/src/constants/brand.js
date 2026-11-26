@@ -1,0 +1,5 @@
+export const BRAND_NAME = '省钱兄架构'
+export const BRAND_ADMIN_TITLE = '社区康养管理后台'
+export const BRAND_ADMIN_SUFFIX = '社区康养管理后台'
+export const BRAND_COMPANY = '西安省钱兄网络科技有限公司'
+export const BRAND_LOGO_TEXT = '社'
